@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>澳门单日深度游路线规划</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", Arial, sans-serif;
+        }
+        body {
+            background-color: #f5f5f5;
+            padding: 20px;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+            padding: 30px;
+        }
+        h1 {
+            text-align: center;
+            color: #2c3e50;
+            margin-bottom: 30px;
+            padding-bottom: 10px;
+            border-bottom: 2px solid #3498db;
+        }
+        .section {
+            margin-bottom: 30px;
+            padding: 20px;
+            border-radius: 8px;
+            background-color: #fafafa;
+        }
+        .section h2 {
+            color: #3498db;
+            margin-bottom: 15px;
+            font-size: 20px;
+        }
+        .overview-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .overview-table td {
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        .overview-table td:first-child {
+            font-weight: bold;
+            width: 30%;
+        }
+        .timeline {
+            position: relative;
+            padding-left: 30px;
+        }
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 10px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background-color: #3498db;
+        }
+        .timeline-item {
+            margin-bottom: 25px;
+            position: relative;
+        }
+        .timeline-time {
+            position: absolute;
+            left: -30px;
+            top: 0;
+            background-color: #3498db;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-weight: bold;
+            font-size: 14px;
+        }
+        .timeline-content {
+            background-color: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+        .timeline-content h3 {
+            color: #2c3e50;
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+        .timeline-content p {
+            color: #555;
+            line-height: 1.6;
+        }
+        .timeline-content .highlight {
+            color: #e74c3c;
+            font-weight: bold;
+        }
+        .budget-table, .traffic-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+        }
+        .budget-table th, .traffic-table th {
+            background-color: #3498db;
+            color: white;
+            padding: 10px;
+            text-align: left;
+        }
+        .budget-table td, .traffic-table td {
+            padding: 10px;
+            border-bottom: 1px solid #eee;
+        }
+        .budget-table tr:last-child td {
+            font-weight: bold;
+            background-color: #f0f8ff;
+        }
+        .tips-list {
+            list-style-type: disc;
+            padding-left: 20px;
+            color: #555;
+            line-height: 1.8;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>澳门单日深度游路线方案</h1>
+
+        <!-- 行程总概览 -->
+        <div class="section">
+            <h2>一、行程总概览</h2>
+            <table class="overview-table">
+                <tr>
+                    <td>出行日期</td>
+                    <td>本周六（示例：2024年10月26日）</td>
+                </tr>
+                <tr>
+                    <td>起止地点</td>
+                    <td>氹仔港澳码头（10:00出发，22:00返程）</td>
+                </tr>
+                <tr>
+                    <td>行程时长</td>
+                    <td>约12小时</td>
+                </tr>
+                <tr>
+                    <td>核心亮点</td>
+                    <td>氹仔休闲美食体验 + 澳门世遗深度探访 + 文创市集互动 + 氹仔商圈夜游</td>
+                </tr>
+                <tr>
+                    <td>总预算</td>
+                    <td>约2780元人民币（含餐饮、门票、交通、手信）</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- 时间轴分段行程 -->
+        <div class="section">
+            <h2>二、时间轴分段行程</h2>
+            <div class="timeline">
+                <div class="timeline-item">
+                    <div class="timeline-time">10:00-10:30</div>
+                    <div class="timeline-content">
+                        <h3>出发：氹仔港澳码头 → 官也街</h3>
+                        <p>乘坐<em>银河度假村免费穿梭巴士</em>（港澳码头→银河酒店），车程约15分钟；下车后步行5分钟至官也街</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">10:30-12:00</div>
+                    <div class="timeline-content">
+                        <h3>氹仔美食初体验：官也街+龙环葡韵</h3>
+                        <p>1. 早餐：<span class="highlight">大利来记猪扒包</span>（本地人推荐，现煎猪扒+酥脆面包，约45澳门元）；搭配<span class="highlight">安德鲁葡挞</span>（正宗葡式风味，约12澳门元/个）</p>
+                        <p>2. 闲逛：官也街品尝木糠布甸、牛杂等街头小食；步行至龙环葡韵住宅式博物馆（免费开放），欣赏葡式建筑与湿地风光</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">12:00-13:30</div>
+                    <div class="timeline-content">
+                        <h3>葡式正餐：官也街葡国餐厅</h3>
+                        <p>选择本地人气餐厅<span class="highlight">小飞象葡国餐厅</span>，推荐菜品：马介休球、葡国鸡、蒜蓉焗大虾，人均消费约250澳门元</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">13:30-14:00</div>
+                    <div class="timeline-content">
+                        <h3>交通：官也街 → 澳门半岛议事亭前地</h3>
+                        <p>乘坐公交25路（约6澳门元/人），车程约20分钟；或的士（约50澳门元），车程约10分钟</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">14:00-16:30</div>
+                    <div class="timeline-content">
+                        <h3>世遗深度游：澳门半岛核心景点</h3>
+                        <p>1. 议事亭前地：澳门历史城区中心广场，欣赏巴洛克风格建筑</p>
+                        <p>2. 大三巴牌坊：澳门标志性景点，见证澳门历史变迁（免费）</p>
+                        <p>3. 澳门博物馆：了解澳门历史文化，门票15澳门元/人</p>
+                        <p>4. 大炮台：俯瞰澳门半岛全景，与大三巴牌坊串联游览（免费）</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">16:30-18:00</div>
+                    <div class="timeline-content">
+                        <h3>文创市集体验：新马路老街市集</h3>
+                        <p>本周六举办<em>澳门老街文创市集</em>（新马路议事亭前地，14:00-20:00，免费开放），可选购本地手信、文创产品，体验街头艺术表演</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">18:00-19:30</div>
+                    <div class="timeline-content">
+                        <h3>晚餐：本地风味小食</h3>
+                        <p>在新马路附近品尝<span class="highlight">义顺牛奶公司双皮奶</span>、<span class="highlight">荣记豆腐面食</span>，或选择地道茶餐厅体验港式晚餐，人均约80澳门元</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">19:30-21:00</div>
+                    <div class="timeline-content">
+                        <h3>氹仔商圈夜游：威尼斯人度假村</h3>
+                        <p>乘坐公交26A路（约6澳门元/人）或的士（约60澳门元）前往威尼斯人；游览大运河购物中心，观赏贡多拉表演（免费观看，乘坐需付费），体验欧式水城风情</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-time">21:00-22:00</div>
+                    <div class="timeline-content">
+                        <h3>返程：威尼斯人 → 氹仔港澳码头</h3>
+                        <p>乘坐<em>威尼斯人免费穿梭巴士</em>（威尼斯人→港澳码头），车程约15分钟，预留充足时间办理返程手续</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- 交通详情 -->
+        <div class="section">
+            <h2>三、交通详情</h2>
+            <table class="traffic-table">
+                <tr>
+                    <th>路段</th>
+                    <th>出行方式</th>
+                    <th>费用（澳门元）</th>
+                    <th>时长</th>
+                </tr>
+                <tr>
+                    <td>港澳码头→官也街</td>
+                    <td>银河度假村免费穿梭巴士</td>
+                    <td>0</td>
+                    <td>约20分钟</td>
+                </tr>
+                <tr>
+                    <td>官也街→议事亭前地</td>
+                    <td>公交25路</td>
+                    <td>6/人</td>
+                    <td>约20分钟</td>
+                </tr>
+                <tr>
+                    <td>议事亭前地→威尼斯人</td>
+                    <td>公交26A路</td>
+                    <td>6/人</td>
+                    <td>约30分钟</td>
+                </tr>
+                <tr>
+                    <td>威尼斯人→港澳码头</td>
+                    <td>威尼斯人免费穿梭巴士</td>
+                    <td>0</td>
+                    <td>约15分钟</td>
+                </tr>
+                <tr>
+                    <td>备用的士</td>
+                    <td>应急出行</td>
+                    <td>约120（预估）</td>
+                    <td>约10-15分钟/段</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- 消费预算明细 -->
+        <div class="section">
+            <h2>四、消费预算明细（单位：人民币）</h2>
+            <table class="budget-table">
+                <tr>
+                    <th>类别</th>
+                    <th>明细</th>
+                    <th>金额</th>
+                </tr>
+                <tr>
+                    <td>餐饮</td>
+                    <td>猪扒包+葡挞+小食+葡式正餐+晚餐</td>
+                    <td>约850元</td>
+                </tr>
+                <tr>
+                    <td>门票</td>
+                    <td>澳门博物馆门票</td>
+                    <td>约13元</td>
+                </tr>
+                <tr>
+                    <td>交通</td>
+                    <td>公交+备用的士预估</td>
+                    <td>约117元</td>
+                </tr>
+                <tr>
+                    <td>杂项</td>
+                    <td>手信+文创产品+饮用水</td>
+                    <td>约1800元</td>
+                </tr>
+                <tr>
+                    <td colspan="2">总预算</td>
+                    <td>约2780元</td>
+                </tr>
+            </table>
+        </div>
+
+        <!-- 出行小贴士 -->
+        <div class="section">
+            <h2>五、出行小贴士</h2>
+            <ul class="tips-list">
+                <li>务必携带港澳通行证及有效签注，建议提前检查签注有效期</li>
+                <li>澳门支持支付宝/微信支付，但部分小店铺仅收现金，建议兑换少量澳门元（约500澳门元足够）</li>
+                <li>澳门紫外线较强，建议携带防晒霜、太阳镜、遮阳帽，穿着舒适的步行鞋</li>
+                <li>免费穿梭巴士需在指定站点乘坐，建议提前查询各酒店穿梭巴士时间表</li>
+                <li>文创市集可能人流量较大，注意保管好个人财物</li>
+                <li>返程前预留充足时间，避免因交通拥堵耽误行程</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
